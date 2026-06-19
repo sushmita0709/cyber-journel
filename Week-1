@@ -1,0 +1,16 @@
+# Week 01 
+## Day01
+
+### What I did
+- Started with setting up TryHackMe, GitHub profile README, Visual Studio
+- Started TryHackMe Pre Security path and completed Module 1 - Introduction to Cyber Security
+- Started Networking Basics module - in progress
+
+### What clicked
+- Understanding how dirb scans for hidden directories on a website
+
+### What confused me
+- Mixed up the dirb command syntax a few times — getting more comfortable now
+
+### New term/command learned
+- `dirb` — a tool that brute-forces hidden directories/files on a web server
